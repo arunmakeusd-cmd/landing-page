@@ -1,6 +1,6 @@
-# ReviveFlow AI — Landing Page
+# ReviewFlow360 — Landing Page
 
-A modern, high-converting single-page website for ReviveFlow AI, a premium revenue optimization platform.
+A modern, high-converting single-page website for ReviewFlow360, a premium revenue optimization platform.
 
 ## Run locally
 
@@ -24,6 +24,6 @@ Then visit `http://localhost:8080` (or the port shown).
 
 ## Customization
 
-- Update `hello@reviveflow.ai` in the footer and CTA for your real contact email.
+- Contact: `contact@reviewflow360.com`, +1 913 289 5536; offices: Kansas USA, Vancouver BC, Mumbai India.
 - Replace testimonial placeholders in the Trust section with real quotes and attributions.
 - Add your own favicon and OG meta tags when deploying.

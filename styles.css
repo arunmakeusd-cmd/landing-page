@@ -657,6 +657,14 @@ a {
   color: var(--color-text);
 }
 
+.footer-offices {
+  display: block;
+  margin-top: var(--space-sm);
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  max-width: 12rem;
+}
+
 .footer-bottom {
   padding: var(--space-md) 0;
   border-top: 1px solid var(--color-border);
